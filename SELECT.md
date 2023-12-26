@@ -1,14 +1,16 @@
 
 # Comando SELECT 
 
-`SELECT * FROM tabela;`
-<p> Este comando vai selecionar toda a tabela , colunas e linhas </p>
+* <p>  Este comando vai selecionar toda a tabela , ou seja todas as colunas  e linhas </p>
 
-<p> Selecionar apenas algumas colunas da tabela clientes </p>
+`SELECT * FROM tabela;`
+
+
+* <p>  Irá Selecionar apenas algumas colunas da tabela cliente </p>
 
 `SELECT ID_Cliente, Nome , Data_Nascimento , Email FROM clientes;`
 
-<p> ou endentado </p>
+* <p>  sefica visualmente melhor com a endentação de linhas , exemplo :    </p>
 
 SELECT ID_Cliente, <br>
  Nome , <br>
