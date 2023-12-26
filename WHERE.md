@@ -27,3 +27,10 @@
  <b> FROM <b/> clientes <br>
  <b> WHERE <b/> Estado_Civil = 's' AND sexo = 'M' ;
 
+5. Mostra apenas OS produtos da marca Dell ou Samsung 
+
+
+ <b> SELECT <b/> * <br>
+ <b> FROM <b/> produtos <br>
+ <b> WHERE <b/> Marca_Produto = 'DELL' OR Marca_Produto = 'Samsung' ;
+
