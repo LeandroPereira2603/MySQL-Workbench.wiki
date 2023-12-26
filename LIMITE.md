@@ -1,7 +1,7 @@
 
-# cOMANDO limite 
+# Comando LIMITE
 
 <p> selecionar as cinco primeiras linhas  </p>
 
-SELECT FROM cliente <b>
-LIMITE 5;
+<b>SELECT FROM </b> cliente <br>
+<b>LIMITE</b>  5;
