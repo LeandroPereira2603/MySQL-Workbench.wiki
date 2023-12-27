@@ -82,4 +82,30 @@ Este comando vai apontar qual a tabela a se referir
  <b> FROM <b/> produtos <br>
  <b> WHERE <b/> Marca_Produto = 'DELL' OR Marca_Produto = 'Samsung' ;
 
+  ## Nomenclaturas em gerais
+ 
+  ### DDL
+
+  <p> Linguagem de definição , criar tabela alterar tabela, estrutura de banco de dados </p>
+
+  ### DML
+
+  <p> excluir dados , manipular dados </P>
+
+  ### DQL
+
+  <p> Solicitaçôes select </p>
+
+  ### DCL 
+
+  <p> Controle que tipo de comando ele vai utilizar </P>
+
+  ### DCL
+
+  <p> controle que ousuario vai ter controle </p>
+
+  ### DTL
+
+  <P> durabilidade consistencia isolamento atomicidade </p>
+
 
