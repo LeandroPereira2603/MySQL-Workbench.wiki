@@ -1,7 +1,7 @@
 
 ## Numericos  
 
-   inteiro : TinyInt , SmallInt , Int, MediumInt , BigInt 
+   Inteiro : TinyInt , SmallInt , Int, MediumInt , BigInt 
 
    Real : Decimal , Float , Double , Real 
   
@@ -9,20 +9,20 @@
 
 
 
-## data/tempo  
+## Data/tempo  
 
-   data / tempo :  Date , DateTime , TimeStamp , Time ,Yer
+   Data / tempo :  Date , DateTime , TimeStamp , Time ,Yer
 
 ## literal  
 
     Literal : Char , VarChar 
     Texto : TyniText , Text , MediumText , LongText 
-    binario : TinyBlob , Blob , MediumBlob,LongBlob
-    coleção : Enum , Set 
+    Binario : TinyBlob , Blob , MediumBlob,LongBlob
+    Coleção : Enum , Set 
 
 
-## espacial 
+## Espacial 
   
 
-      geometry , Point , Polygon , MultiPolygon 
+     Especial :  geometry , Point , Polygon , MultiPolygon 
 
