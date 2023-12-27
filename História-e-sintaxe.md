@@ -6,3 +6,9 @@
 ## Modelos 
 1. Modelo hierrarquico 
 2. Modelo Relacional 
+
+
+## Sobre a nomenclatura 
+**S**tructured **E**nglish **Qu**ery **L**anguage  <BR>
+**SEQUEL**
+**SQL**
