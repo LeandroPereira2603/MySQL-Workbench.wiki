@@ -84,27 +84,27 @@ Este comando vai apontar qual a tabela a se referir
 
   ## Nomenclaturas em gerais
  
-   DDL
+   **DDL**
 
   <p> Linguagem de definição , criar tabela alterar tabela, estrutura de banco de dados </p>
 
-   DML
+  **DML**
 
   <p> excluir dados , manipular dados </P>
 
-   DQL
+   **DQL**
 
   <p> Solicitaçôes select </p>
 
-   DCL 
+   **DCL** 
 
   <p> Controle que tipo de comando ele vai utilizar </P>
 
-   DCL
+   **DCL**
 
   <p> controle que ousuario vai ter controle </p>
 
- DTL
+ **DTL**
 
   <P> durabilidade consistencia isolamento atomicidade </p>
 
