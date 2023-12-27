@@ -112,10 +112,13 @@ Este comando vai apontar qual a tabela a se referir
 
   **describle pessoas**
    <p> serve para mostrar as informaçôes do tipo e os nomes da tabela </p>
+
   **show database**
    <p> mostra todos os bancos de dados </p>
+
   **use cadastro**
    <p> vai selecionar o banco de dados cadastro  que </p>
+
   **status**
   <p> mmostra qual e o banco de dados que  esta sendo formatado </p>
    
