@@ -109,19 +109,19 @@ LIMITE  5;
  
    **DDL** (Data Define Language)
 
-  <p> **Linguagem de definição**: CREATE , ALTER , DROP , TRUNCATE , RENAME  </p>
+  <p> Linguagem de definição : CREATE , ALTER , DROP , TRUNCATE , RENAME  </p>
 
   **DML** (Data Manipulation Language)
 
-  <p> **Linguagem de manipulação** : INSERT , UPDATE , DELETE , MERGE</P>
+  <p> Linguagem de manipulação : INSERT , UPDATE , DELETE , MERGE</P>
 
    **DCL** (Data Control Language)
 
-  <p> **linguagem de controle** : GRANT , REVOKE  </p>
+  <p> linguagem de controle : GRANT , REVOKE  </p>
 
    **TCL** ou **DTL** (Translation Control Language)
 
-  <p> **linguagem de controle**: COMMIT , ROLLBACK , SAVE POINT</P>
+  <p> linguagem de controle : COMMIT , ROLLBACK , SAVE POINT</P>
 
    **DQL** (Data Query Language )
 
@@ -140,7 +140,7 @@ LIMITE  5;
    <p> vai selecionar o banco de dados cadastro  que </p>
 
   **status**
-  <p> mmostra qual e o banco de dados que  esta sendo formatado </p>
+  <p> mostra qual e o banco de dados que  esta sendo formatado </p>
    
   **show table**
   <p> mostra a tabela </p>
