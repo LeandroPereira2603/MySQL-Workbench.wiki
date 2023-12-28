@@ -53,57 +53,57 @@ LIMITE  5;
 
 3. <p> Desta forma fica visualmente melhor     </p>
 
-      ```sql
-        SELECT ID_Cliente, 
-        Nome , <br>
-        Data_Nascimento ,
-        Email<br>
-        FROM clientes;
-      ```
+ ```sql
+  SELECT ID_Cliente, 
+  Nome , <br>
+  Data_Nascimento ,
+  Email<br>
+  FROM clientes;
+ ```
 
 ## WHERE 
 <p> Serve para filtrar dados  </p>
 
 1. Mostra apenas os produtos com preços iguais ou maiores que R$:1,000
 
-```sql
+ ```sql
   SELECT  * 
   FROM  produtos 
   WHERE  Preco_Unit = 3100;
-```
+ ```
 
 2. Mostra apenas os produtos da marca DELL
 
-```sql
- SELECT  * 
- FROM  produtos 
- WHERE <b/> Marca_Produto = 'DELL';
-```
+ ```sql
+  SELECT  * 
+  FROM  produtos 
+  WHERE Marca_Produto = 'DELL';
+ ```
 
 3. Mostra apenas OS PEDIDOS FEITOS NO DIA 03/01/2019,colocar no formato americano 
 
-```sql
+ ```sql
   SELECT  * 
   FROM  pedidos 
   WHERE  Data_Vendas = '2019-01-03';
-```
+ ```
 
 
 4. Mostra apenas OS clientess Solteiroa do sexo masculino  
 
-```sql
- SELECT  * 
- FROM  clientes 
- WHERE  Estado_Civil = 's' AND sexo = 'M' ;
-```
+ ```sql
+  SELECT  * 
+  FROM  clientes 
+  WHERE  Estado_Civil = 's' AND sexo = 'M' ;
+ ```
 
 5. Mostra apenas OS produtos da marca Dell ou Samsung 
 
-```sql
+ ```sql
   SELECT  * 
   FROM  produtos 
   WHERE Marca_Produto = 'DELL' OR Marca_Produto = 'Samsung' ;
-```
+ ```
 
   ## Nomenclaturas em gerais
  
