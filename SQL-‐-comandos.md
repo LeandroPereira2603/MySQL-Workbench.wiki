@@ -107,29 +107,26 @@ LIMITE  5;
 
   ## Nomenclaturas em gerais
  
-   **DDL**
+   **DDL** (Data Define Language)
 
-  <p> Linguagem de definição , criar tabela alterar tabela, estrutura de banco de dados </p>
+  <p> **Linguagem de definição**: CREATE , ALTER , DROP , TRUNCATE , RENAME  </p>
 
-  **DML**
+  **DML** (Data Manipulation Language)
 
-  <p> excluir dados , manipular dados </P>
+  <p> **Linguagem de manipulação** : INSERT , UPDATE , DELETE , MERGE</P>
 
-   **DQL**
+   **DCL** (Data Control Language)
 
-  <p> Solicitaçôes select </p>
+  <p> **linguagem de controle** : GRANT , REVOKE  </p>
 
-   **DCL** 
+   **TCL** ou **DTL** (Translation Control Language)
 
-  <p> Controle que tipo de comando ele vai utilizar </P>
+  <p> **linguagem de controle**: COMMIT , ROLLBACK , SAVE POINT</P>
 
-   **DCL**
+   **DQL** (Data Query Language )
 
-  <p> controle que ousuario vai ter controle </p>
+  <p> SELECT </p>
 
- **DTL**
-
-  <P> durabilidade consistencia isolamento atomicidade </p>
 
 ## Comandos para o terminal 
 
