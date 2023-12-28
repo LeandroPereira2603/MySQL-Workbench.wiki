@@ -141,18 +141,18 @@ LIMITE  5;
    <p> mostra todos os bancos de dados </p>
 
  ```sql
-    use cadastro
+  use cadastro
  ```
 
    <p> vai selecionar o banco de dados cadastro  que </p>
 
  ```sql
-   status
+  status
  ```
   <p> mostra qual e o banco de dados que  esta sendo formatado </p>
    
  ```sql
-    show table
+  show table
  ```
 
   <p> mostra a tabela </p>
