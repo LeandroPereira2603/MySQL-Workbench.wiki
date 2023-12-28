@@ -2,7 +2,7 @@
 ## Numericos  
 
    Inteiro : TinyInt , SmallInt , Int, MediumInt , BigInt <br>
-   Real : Decimal , Float , Double , Real  br>
+   Real : Decimal , Float , Double , Real  <br>
    Lógico : Bit , booleam  
 
 
