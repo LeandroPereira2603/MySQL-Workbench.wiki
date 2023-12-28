@@ -10,15 +10,16 @@ SELECT ID_Cliente AS 'ID do cliente', Nome AS 'Nome de cliente ' , Data_Nascimen
 
 ## FROM
 
+<p> Este comando vai apontar qual a tabela a se referir </p>
+
 ```sql
  SELECT * FROM pedido ;
 ```
 
-Este comando vai apontar qual a tabela a se referir
 
 ## LIMITE
 
-<p> selecionar as cinco primeiras linhas  </p>
+<p> Este comando vai selecionar as cinco primeiras linhas  </p>
 
 ```sql
 SELECT FROM  cliente 
@@ -62,6 +63,7 @@ LIMITE  5;
  ```
 
 ## WHERE 
+
 <p> Serve para filtrar dados  </p>
 
 1. Mostra apenas os produtos com preços iguais ou maiores que R$:1,000
