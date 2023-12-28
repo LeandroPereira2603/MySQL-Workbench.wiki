@@ -105,27 +105,27 @@ LIMITE  5;
   WHERE Marca_Produto = 'DELL' OR Marca_Produto = 'Samsung' ;
  ```
 
-  ## Nomenclaturas em gerais
+  ## Nomenclaturas, siglas de indentificação 
  
    **DDL** (Data Define Language)
 
-  <p> Linguagem de definição : CREATE , ALTER , DROP , TRUNCATE , RENAME  </p>
+  <p> Linguagem de definição : CREATE , ALTER , DROP , TRUNCATE , RENAME  </p> <br>
 
   **DML** (Data Manipulation Language)
-
-  <p> Linguagem de manipulação : INSERT , UPDATE , DELETE , MERGE</P>
+ 
+  <p> Linguagem de manipulação : INSERT , UPDATE , DELETE , MERGE</P><br>
 
    **DCL** (Data Control Language)
 
-  <p> linguagem de controle : GRANT , REVOKE  </p>
+  <p> linguagem de controle : GRANT , REVOKE  </p> <br>
 
    **TCL** ou **DTL** (Translation Control Language)
 
-  <p> linguagem de controle : COMMIT , ROLLBACK , SAVE POINT</P>
+  <p> linguagem de controle : COMMIT , ROLLBACK , SAVE POINT</P> <br>
 
    **DQL** (Data Query Language )
 
-  <p> SELECT </p>
+  <p> SELECT </p> <br>
 
 
 ## Comandos para o terminal 
