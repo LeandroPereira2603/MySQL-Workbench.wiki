@@ -12,12 +12,9 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 
 ### Possiveis erros que pode ocasionar com XAMPP
 
- Modelos 
-1. Modelo hierrarquico 
-2. Modelo Relacional 
 
 
- Sobre a nomenclatura 
+### Sobre a nomenclatura 
 **S**tructured **E**nglish **Qu**ery **L**anguage  <BR>
 **SEQUEL**
 **SQL**
