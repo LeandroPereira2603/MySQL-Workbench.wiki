@@ -1,10 +1,9 @@
 
 ## Numericos  
 
-
-   Inteiro : TinyInt , SmallInt , Int, MediumInt , BigInt 
-   Real : Decimal , Float , Double , Real 
-   Lógico : Bit , booleam 
+   Inteiro : TinyInt , SmallInt , Int, MediumInt , BigInt <br>
+   Real : Decimal , Float , Double , Real  br>
+   Lógico : Bit , booleam  
 
 
 ## Data/tempo  
