@@ -105,7 +105,7 @@ LIMITE  5;
   WHERE Marca_Produto = 'DELL' OR Marca_Produto = 'Samsung' ;
  ```
 
-  ## Nomenclaturas, siglas de indentificação 
+  ## Nomenclaturas : siglas de indentificação 
  
    **DDL** (Data Define Language)
 
