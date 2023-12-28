@@ -128,7 +128,7 @@ LIMITE  5;
   <p> SELECT </p> <br>
 
 
-## Comandos para o terminal 
+## Comandos para o terminal prompt de comando 
 
  ```sql
     describle pessoas
