@@ -8,18 +8,18 @@
 
 ## Data/tempo  
 
-   **Data / tempo** :  Date , DateTime , TimeStamp , Time ,Yer  <br>
+   Data / tempo :  Date , DateTime , TimeStamp , Time ,Yer  
 
 ## literal  
-
-    **Literal** : Char , VarChar   <br>
-    **Texto** : TyniText , Text , MediumText , LongText   <br>
-    **Binario** : TinyBlob , Blob , MediumBlob,LongBlob  <br>
-    **Coleção** : Enum , Set  <br>
+   
+    Literal : Char , VarChar   
+    Texto : TyniText , Text , MediumText , LongText   
+    Binario : TinyBlob , Blob , MediumBlob , LongBlob  
+    Coleção : Enum , Set  
 
 
 ## Espacial 
   
 
-     **Especial** :  geometry , Point , Polygon , MultiPolygon  <br> 
+     Especial :  geometry , Point , Polygon , MultiPolygon  
 
