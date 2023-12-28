@@ -130,17 +130,29 @@ LIMITE  5;
 
 ## Comandos para o terminal 
 
-  **describle pessoas**
+ ```sql
+    describle pessoas
+ ```
    <p> serve para mostrar as informaçôes do tipo e os nomes da tabela </p>
 
-  **show database**
+ ```sql
+    show database
+ ```
    <p> mostra todos os bancos de dados </p>
 
-  **use cadastro**
+ ```sql
+    use cadastro
+ ```
+
    <p> vai selecionar o banco de dados cadastro  que </p>
 
-  **status**
+ ```sql
+   status
+ ```
   <p> mostra qual e o banco de dados que  esta sendo formatado </p>
    
-  **show table**
+ ```sql
+    show table
+ ```
+
   <p> mostra a tabela </p>
