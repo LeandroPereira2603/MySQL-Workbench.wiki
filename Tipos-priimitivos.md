@@ -5,6 +5,7 @@
    Real : Decimal , Float , Double , Real 
    Lógico : Bit , booleam 
 
+
 ## Data/tempo  
 
    Data / tempo :  Date , DateTime , TimeStamp , Time ,Yer
