@@ -62,14 +62,14 @@ CREATE DATABASE bd ;
 ## Inserir uma coluna profissao depois da coluna nome 
 
 ```sql
-ALTER TABLE pessoadois 
+ALTER TABLE pessoas 
 ADD COLUMN profissao varchar (20) AFTER nome ;
 ```
 
 ## Inserir uma coluna profissao primeiro campo da tabela  
 
 ```sql
-ALTER TABLE pessoadois 
+ALTER TABLE pessoas 
 ADD COLUMN profissao varchar (20) FIRST ;
 ```
 # Deletar 
@@ -85,14 +85,14 @@ ADD COLUMN profissao varchar (20) FIRST ;
 ## Modificando o tipo primitivo e constraint da coluna 
 
 ```sql
- ALTER TABLE pessoadois 
+ ALTER TABLE pessoas
  MODIFY COLUMN profissao varchar (20) NOT NULL  ;
 ```
 
 ## Modificar o nome da coluna profissão para prof 
 
 ```sql
- ALTER TABLE pessoadois 
+ ALTER TABLE pessoas 
  CHANGE COLUMN profissao prof varchar(40) ;
 ```
 * Renomear
