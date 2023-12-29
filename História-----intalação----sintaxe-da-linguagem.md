@@ -20,3 +20,38 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 **SQL**
 
 
+## Sintaxe da Linguagem 
+
+<p> pode deixar os comandos em uppoercase maiusculo  </p>
+
+```sql
+ create database cadastro;
+```
+
+<p> e também pode deixar em  maiusculo </p>
+
+```sql
+ CREATE DATABASE cadastro;
+```
+
+<P> pode definir os nomes com crase ou sem crase , o recomendado é sem crase 
+
+<p> exemplo com crase </p>
+
+```SQL 
+ CREATE TABLE exemplo (
+ `nome` VARCHAR (20),
+ `peso` float
+ );
+```
+
+<p> exemplo sem crase </p>
+
+```SQL 
+ CREATE TABLE exemplo (
+  nome VARCHAR (20),
+  peso float
+ );
+```
+
+
