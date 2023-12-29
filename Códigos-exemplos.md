@@ -55,14 +55,14 @@ CREATE DATABASE bd ;
  ADD COLUMN profissao varchar (20);
 ```
 
-# Inserir uma coluna profissao depois da coluna nome 
+## Inserir uma coluna profissao depois da coluna nome 
 
 ```sql
 ALTER TABLE pessoadois 
 ADD COLUMN profissao varchar (20) AFTER nome ;
 ```
 
-# Inserir uma coluna profissao primeiro campo da tabela  
+## Inserir uma coluna profissao primeiro campo da tabela  
 
 ```sql
 ALTER TABLE pessoadois 
