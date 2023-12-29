@@ -1,7 +1,6 @@
 ## NOT NULL
 
- <p> os parâmetros em MySql são CONSTRAINT </P>
-
+<p>exemplo:</p>
 
 ```sql
  CREATE TABLE pessoas (
@@ -19,6 +18,7 @@
 * DECIMAL  = DECIMAL(3,2) = 102,00 .
 * DEFAULT = se o úsuario não preencher este espaço , ira colocar o padrção Brasil .
 * DEFAULT CHARSET - UTF8 = vai padronizar com caracteres com acento .
+* os parâmetros em MySql são CONSTRAINT .
 
 ## PRIMARY KEY & AUTO INCREMENT  
 
