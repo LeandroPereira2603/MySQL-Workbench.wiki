@@ -120,9 +120,12 @@ LIMITE  5;
  DROP TABLE cadastro;
  ```
 
-## Definir o padrão de caractere com acento 
+## Definir o padrão de caractere 
+
+<p> Tem que colocar junto ao criar o banco de dados para funcionar  </p>
 
  ```MySql
+ CREATE DATABASE cadastro 
  DEFAULT CHARACTER SET utf8 
  DEFAULT COLLATE utf8_general_ci;
  ```
