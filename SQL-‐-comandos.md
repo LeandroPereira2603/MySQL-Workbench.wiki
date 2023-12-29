@@ -120,6 +120,14 @@ LIMITE  5;
  DROP TABLE cadastro;
  ```
 
+## Definir o padrão de caractere com acento 
+
+ ```sql
+ DEFAULT CHARACTER SET utf8 
+ DEFAULT COLLATE utf8_general_ci;
+ ```
+
+
 ## CONSTRAINT  
 
 os parâmetros em MySql são CONSTRAINT 
