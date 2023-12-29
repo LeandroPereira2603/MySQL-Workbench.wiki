@@ -1,13 +1,14 @@
-## 
+##
 
 ```SQL
 UPDATE cursos 
 SET nome = "HTML5"
-WHERE idcurso = 1 ;
-
-
-
+WHERE id = '1' ;
 ```
+
+* UPDATE = atualizar 
+* set = configure 
+* WHERE = quando
 
 
 ```SQL
