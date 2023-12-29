@@ -77,3 +77,11 @@ ADD COLUMN profissao varchar (20) FIRST ;
 ```
 
 
+## Modificando o tipo primitivo da coluna 
+
+```sql
+ ALTER TABLE pessoadois 
+ MODIFY COLUMN profissao varchar (20) NOT NULL  ;
+```
+
+
