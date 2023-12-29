@@ -49,7 +49,7 @@
  ano year DEFAULT '2016'
  ) DEFAULT CHARSET = utf8;
 ```
-* IF NOT EXISTS = serve para verificar se ja tem no banco de dados exemplo cursos , para não reescrever por cima .
+* IF NOT EXISTS = serve para verificar se ja tem no banco de dados , exemplo o nome cursos , para não reescrever por cima.
 * UNIQUE = serve para não deixar colocar o mesmo nome 
 * UNSIGNED = 
 
