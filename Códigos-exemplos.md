@@ -84,4 +84,11 @@ ADD COLUMN profissao varchar (20) FIRST ;
  MODIFY COLUMN profissao varchar (20) NOT NULL  ;
 ```
 
+## Modificar o nome da coluna profissão para prof 
+
+```sql
+ ALTER TABLE pessoadois 
+ CHANGE COLUMN profissao prof varchar(40) ;
+```
+
 
