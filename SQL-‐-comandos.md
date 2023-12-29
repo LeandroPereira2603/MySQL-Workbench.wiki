@@ -108,7 +108,7 @@ LIMITE  5;
  ```
 ## DROP
 
-1. IRÁ deletar o banco de dados cadastro
+1. Irá deletar o banco de dados cadastro
 
  ```sql
  DROP DATABASE cadastro;
