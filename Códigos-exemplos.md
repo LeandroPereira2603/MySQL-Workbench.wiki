@@ -54,6 +54,21 @@ CREATE DATABASE bd ;
  ALTER TABLE pessoas 
  ADD COLUMN profissao varchar (20);
 ```
+
+# Inserir uma coluna profissao depois da coluna nome 
+
+```sql
+ALTER TABLE pessoadois 
+ADD COLUMN profissao varchar (20) AFTER nome ;
+```
+
+# Inserir uma coluna profissao primeiro campo da tabela  
+
+```sql
+ALTER TABLE pessoadois 
+ADD COLUMN profissao varchar (20) FIRST ;
+```
+
 ## Deletar a coluna profissao na tabela pessoas , no banco de dados bd 
 
 ```sql
