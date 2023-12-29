@@ -7,7 +7,7 @@ WHERE id = '1' ;
 ```
 
 * UPDATE = atualizar 
-* set = configure alterar 
+* SET = configure alterar 
 * WHERE = quando
 
 
