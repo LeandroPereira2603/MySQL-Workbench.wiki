@@ -1,10 +1,10 @@
-## Criar Banco de dados 
+## Criar  um Banco de dados exemplo : bd
 
 ```sql
 CREATE DATABASE bd ;
 ```
 
-## Criar tabela no bd e criar colunas com definição de tipo  
+## Criar tabela e criar colunas com definição de tipo no bd   
 
  ```sql
 
@@ -21,7 +21,7 @@ CREATE DATABASE bd ;
 
  ```
 
-## Criar um registro na tabela no banco de dados 
+## Criar um registro na tabela no bd 
 
 ```sql
  INSERT INTO pessoas 
