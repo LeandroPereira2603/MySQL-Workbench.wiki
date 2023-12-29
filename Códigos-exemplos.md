@@ -1,3 +1,6 @@
+# Criar 
+
+
 ## Criar  um Banco de dados exemplo : bd
 
 ```sql
@@ -20,6 +23,7 @@ CREATE DATABASE bd ;
 ) DEFAULT CHARSET = utf8 ;
 
  ```
+# Inserir 
 
 ## Inserir um registro na tabela pessoas no bd 
 
@@ -68,6 +72,7 @@ ADD COLUMN profissao varchar (20) AFTER nome ;
 ALTER TABLE pessoadois 
 ADD COLUMN profissao varchar (20) FIRST ;
 ```
+# Deletar 
 
 ## Deletar a coluna profissao na tabela pessoas , no banco de dados bd 
 
@@ -75,7 +80,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
  ALTER TABLE pessoas 
  DROP COLUMN profissao;
 ```
-
+# Modificar 
 
 ## Modificando o tipo primitivo e constraint da coluna 
 
@@ -90,6 +95,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
  ALTER TABLE pessoadois 
  CHANGE COLUMN profissao prof varchar(40) ;
 ```
+* Renomear
 
 ## Renomear o nome da tabela pessoas para pessoadois
 
