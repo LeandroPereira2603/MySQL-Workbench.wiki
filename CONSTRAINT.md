@@ -19,3 +19,19 @@
 * DECIMAL  = DECIMAL(3,2) = 102,00 .
 * DEFAULT = se o úsuario não preencher este espaço , ira colocar o padrção Brasil .
 * DEFAULT CHARSET - UTF8 = vai padronizar com caracteres com acento .
+
+## PRIMARY KEY & AUTO INCREMENT  
+
+```sql
+ CREATE TABLE pessoas (
+ id INT NOT NULL AUTO_INCREMENT,
+ nome VARCHAR (30) NOT NULL ,
+ nascimento DATE,
+ sexo ENUM('M' ,'F'),
+ peso DECIMAL(5,2),
+ altura DECIMAL(3,2)  ,
+ nacionalidade VARCHAR(20) DEFAULT 'BRASIL',
+ PRYMARY KEY (id)
+) DEFAULT CHARSET = utf8 ;
+```
+
