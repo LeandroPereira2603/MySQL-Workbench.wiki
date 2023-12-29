@@ -21,7 +21,7 @@ CREATE DATABASE bd ;
 
  ```
 
-## Criar um registro na tabela pessoas no bd 
+## Inserir um registro na tabela pessoas no bd 
 
 ```sql
  INSERT INTO pessoas 
@@ -38,7 +38,7 @@ CREATE DATABASE bd ;
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
 ```
 
-## Criar vários registros na tabela pessoas para o banco de dados bd
+## Inserir vários registros na tabela pessoas para o banco de dados bd
 
 ```sql 
  INSERT INTO pessoas 
@@ -48,9 +48,17 @@ CREATE DATABASE bd ;
  ('Fulano ','1990-01-12','M', '75.4','2.83','EUA'),
  ('Beltrano','1983-01-12','M', '75.4','2.83','Corea');
 ```
-## Criar uma coluna na tabela pessoas , no banco de dados bd
+## Inserir uma coluna profissao na tabela pessoas , no banco de dados bd
 
 ```sql
  ALTER TABLE pessoas 
  ADD COLUMN profissao varchar (20);
 ```
+## Deletar a coluna profissao na tabela pessoas , no banco de dados bd 
+
+```sql
+ ALTER TABLE pessoas 
+ DROP COLUMN profissao;
+```
+
+
