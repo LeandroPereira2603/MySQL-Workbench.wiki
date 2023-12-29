@@ -25,3 +25,11 @@
  VALUES
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
 ```
+
+<p> quando esta igual a ordem que está no banco de dados não precisa definila os campos , exemplo : </p>
+
+```sql
+ INSERT INTO pessoas 
+ VALUES
+ ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
+```
