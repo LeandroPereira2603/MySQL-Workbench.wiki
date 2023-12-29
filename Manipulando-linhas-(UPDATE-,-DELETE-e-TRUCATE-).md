@@ -10,9 +10,10 @@ WHERE id = '1' ;
 * SET = configure alterar 
 * WHERE = quando
 
+## DELETE 
 
 ```SQL
-
-
+DELETE FROM cursos 
+WHERE id = '8';
 
 ```
