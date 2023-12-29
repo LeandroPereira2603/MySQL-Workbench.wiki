@@ -31,7 +31,7 @@
  peso DECIMAL(5,2),
  altura DECIMAL(3,2)  ,
  nacionalidade VARCHAR(20) DEFAULT 'BRASIL',
- PRYMARY KEY (id)
+ PRIMARY KEY (id)
 ) DEFAULT CHARSET = utf8 ;
 ```
 
