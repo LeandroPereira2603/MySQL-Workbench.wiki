@@ -56,9 +56,9 @@ LIMITE  5;
 
  ```sql
   SELECT ID_Cliente, 
-  Nome , <br>
+  Nome , 
   Data_Nascimento ,
-  Email<br>
+  Email
   FROM clientes;
  ```
 
