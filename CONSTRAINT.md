@@ -38,3 +38,18 @@
 * AUTO_INCREMENT = toda vez que é adicionado um novo cadastro irá colocar um número em ordem crescente .
 * PRIMARY KEY = serve para não ter duplicidade .
 
+## UNIQUE  /  USIGNED 
+
+```sql 
+ CREATE TABLE IF NOT EXISTS cursos (
+ nome VARCHAR(30) NOT NULL UNIQUE,
+ descricao text ,
+ carga int UNSIGNED ,
+ totaulas int ,
+ ano year DEFAULT '2016'
+ ) DEFAULT CHARSET = utf8;
+```
+
+* UNIQUE = serve para não deixar colocar o mesmo nome 
+* UNSIGNED = 
+
