@@ -2,7 +2,7 @@
 
 ```SQL
 UPDATE cursos 
-SET nome = "HTML5"
+SET nome = "HTML5" , ano ="2015"
 WHERE id = '1' ;
 ```
 
