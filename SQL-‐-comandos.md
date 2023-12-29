@@ -144,7 +144,7 @@ LIMITE  5;
  peso DECIMAL(5,2),
  altura DECIMAL(3,2)  ,
  nacionalidade VARCHAR(20) DEFAULT 'BRASIL'
-) DEFAULT CHARSET - utf8 ;
+) DEFAULT CHARSET = utf8 ;
 ```
 
 * NOT NULL = obrigatório o usuário preencher este espaço .
