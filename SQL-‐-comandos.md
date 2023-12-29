@@ -106,6 +106,23 @@ LIMITE  5;
   FROM  produtos 
   WHERE Marca_Produto = 'DELL' OR Marca_Produto = 'Samsung' ;
  ```
+## DROP
+
+1. IRÁ deletar o banco de dados cadastro
+
+ ```sql
+ DROP DATABASE cadastro;
+ ```
+
+2. Irá deletar a tabela cadastro;
+
+ ```sql
+ DROP TABLE cadastro;
+ ```
+
+## CONSTRAINT  
+
+os parâmetros em MySql são CONSTRAINT 
 
   ## Nomenclaturas : siglas de indentificação 
  
