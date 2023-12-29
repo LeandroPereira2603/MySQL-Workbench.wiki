@@ -33,3 +33,14 @@
  VALUES
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
 ```
+
+## Criar vários registros no banco de dados 
+
+```sql 
+ INSERT INTO pessoas 
+ (nome,nascimento,sexo,peso,altura,nacionalidade)
+ VALUES
+ ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL'),
+ ('Fulano ','1990-01-12','M', '75.4','2.83','EUA'),
+ ('Beltrano','1983-01-12','M', '75.4','2.83','Corea');
+```
