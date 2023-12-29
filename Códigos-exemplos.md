@@ -17,7 +17,7 @@
 
  ```
 
-## Criar um registro no banco de dados 
+## Criar um registro na tabela no banco de dados 
 
 ```sql
  INSERT INTO pessoas 
@@ -34,7 +34,7 @@
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
 ```
 
-## Criar vários registros no banco de dados 
+## Criar vários registros para tabela no  banco de dados 
 
 ```sql 
  INSERT INTO pessoas 
@@ -43,4 +43,10 @@
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL'),
  ('Fulano ','1990-01-12','M', '75.4','2.83','EUA'),
  ('Beltrano','1983-01-12','M', '75.4','2.83','Corea');
+```
+## Criar uma coluna na tabela , no banco de dados 
+
+```sql
+ ALTER TABLE pessoas 
+ ADD COLUMN profissao varchar (20);
 ```
