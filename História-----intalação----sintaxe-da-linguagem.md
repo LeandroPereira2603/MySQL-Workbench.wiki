@@ -12,12 +12,17 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 
 ### Possiveis erros que pode ocasionar com XAMPP
 
-
+## Boas práticas de programação MySql
 
 ### Sobre a nomenclatura 
 **S**tructured **E**nglish **Qu**ery **L**anguage  <BR>
 **SEQUEL**
 **SQL**
+
+Parâmetro = em MySql é constraint .
+result set (painel de depuração )  = que mostra os  resultados dos dados da tabela das instruçôes  .
+* Linhas = tudo que estiver em linas são registros  .
+* Colunas = Tudo que estiver em colunas são considerado campos ou atributos .
 
 
 ## Sintaxe da Linguagem 
@@ -55,5 +60,7 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 ```
 
 <p> observa-se que o último definição para nome e tipo não tem virgula , para apontar que e a ultima instrução , isto e obrigatório se não vai dar erro de sintaxe </p>
+
+
 
 
