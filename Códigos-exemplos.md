@@ -21,7 +21,7 @@ CREATE DATABASE bd ;
 
  ```
 
-## Criar um registro na tabela no bd 
+## Criar um registro na tabela pessoas no bd 
 
 ```sql
  INSERT INTO pessoas 
