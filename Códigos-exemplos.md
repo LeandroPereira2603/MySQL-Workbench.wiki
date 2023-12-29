@@ -23,5 +23,5 @@
  INSERT INTO pessoas 
  (nome,nascimento,sexo,peso,altura,nacionalidade)
  VALUES
- ('Ciclano Fulano ','1993-01-12','M', '75,4','2,83','BRASIL');
+ ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
 ```
