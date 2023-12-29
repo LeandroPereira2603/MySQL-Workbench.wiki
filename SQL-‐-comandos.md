@@ -120,7 +120,7 @@ LIMITE  5;
  DROP TABLE cadastro;
  ```
 
-## Definir o padrão de caractere 
+## Definir o padrão de caractere utf8
 
 <p> Tem que colocar junto ao criar o banco de dados para funcionar  </p>
 
