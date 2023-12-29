@@ -50,6 +50,6 @@
  ) DEFAULT CHARSET = utf8;
 ```
 * IF NOT EXISTS = serve para verificar se ja tem no banco de dados , exemplo o nome cursos , para não reescrever por cima.
-* UNIQUE = serve para não deixar colocar o mesmo nome 
-* UNSIGNED = 
+* UNIQUE = serve para não deixar colocar o mesmo nome .
+* UNSIGNED = sem sinal .
 
