@@ -91,11 +91,11 @@ ADD COLUMN profissao varchar (20) FIRST ;
  CHANGE COLUMN profissao prof varchar(40) ;
 ```
 
-## Renomear o nome da tabela 
+## Renomear o nome da tabela pessoas para pessoadois
 
 ```sql
- ALTER TABLE pessoadois 
- RENAME TO pessoas ;
+ ALTER TABLE pessoas 
+ RENAME TO pessoadois ;
 ```
 
 
