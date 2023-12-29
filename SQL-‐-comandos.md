@@ -147,11 +147,11 @@ LIMITE  5;
 ) DEFAULT CHARSET - utf8 ;
 ```
 
-* NOT NULL = obrigatório o usuário preencher este esaço
-* ENUM = selecionar apenas esta duas opções
-* DECIMAL  = DECIMAL(3,2) = 102,00
-* DEFAULT = se o úsuario não preencher este espaço , ira colocar o padrção Brasil
-* DEFAULT CHARSET - UTF8 = padrã com caracteres com acento
+* NOT NULL = obrigatório o usuário preencher este espaço .
+* ENUM = selecionar apenas estas duas opções .
+* DECIMAL  = DECIMAL(3,2) = 102,00 .
+* DEFAULT = se o úsuario não preencher este espaço , ira colocar o padrção Brasil .
+* DEFAULT CHARSET - UTF8 = vai padronizar com caracteres com acento .
 
   ## Nomenclaturas : siglas de indentificação 
  
