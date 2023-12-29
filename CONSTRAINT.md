@@ -1,0 +1,21 @@
+## NOT NULL
+
+ <p> os parâmetros em MySql são CONSTRAINT </P>
+
+
+```sql
+ CREATE TABLE pessoas (
+ nome VARCHAR (30) NOT NULL ,
+ nascimento DATE,
+ sexo ENUM('M' ,'F'),
+ peso DECIMAL(5,2),
+ altura DECIMAL(3,2)  ,
+ nacionalidade VARCHAR(20) DEFAULT 'BRASIL'
+) DEFAULT CHARSET = utf8 ;
+```
+
+* NOT NULL = obrigatório o usuário preencher este espaço .
+* ENUM = selecionar apenas estas duas opções .
+* DECIMAL  = DECIMAL(3,2) = 102,00 .
+* DEFAULT = se o úsuario não preencher este espaço , ira colocar o padrção Brasil .
+* DEFAULT CHARSET - UTF8 = vai padronizar com caracteres com acento .
