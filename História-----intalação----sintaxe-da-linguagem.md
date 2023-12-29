@@ -54,4 +54,6 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
  );
 ```
 
+<p> observa-se que o último definição para nome e tipo não tem virgula , para apontar que e a ultima instrução , isto e obrigatório se não vai dar erro de sintaxe </p>
+
 
