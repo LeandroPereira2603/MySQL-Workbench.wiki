@@ -77,7 +77,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
 ```
 
 
-## Modificando o tipo primitivo da coluna 
+## Modificando a constraint da coluna 
 
 ```sql
  ALTER TABLE pessoadois 
