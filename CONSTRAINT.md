@@ -35,3 +35,6 @@
 ) DEFAULT CHARSET = utf8 ;
 ```
 
+* AUTO_INCREMENT = toda vez que é adicionado um novo cadastro irá colocar um número em ordem crescente .
+* PRIMARY KEY = serve para não ter duplicidade .
+
