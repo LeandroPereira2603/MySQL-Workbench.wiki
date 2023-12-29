@@ -110,7 +110,7 @@ LIMITE  5;
 
 1. Irá deletar o banco de dados cadastro
 
- ```sql
+ ```MySql
  DROP DATABASE cadastro;
  ```
 
@@ -122,7 +122,7 @@ LIMITE  5;
 
 ## Definir o padrão de caractere com acento 
 
- ```sql
+ ```MySql
  DEFAULT CHARACTER SET utf8 
  DEFAULT COLLATE utf8_general_ci;
  ```
