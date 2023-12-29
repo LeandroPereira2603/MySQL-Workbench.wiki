@@ -3,13 +3,25 @@
 ## Criar tabela e criar colunas com definição de tipo  
 
  ```sql
-CREATE TABLE pessoas (
-nome varchar(30),
-idade tinyint ,
-sexo char (1),
-peso float,
-altura float,
-nacionalidade varchar(20)
-);
+
+ CREATE TABLE pessoas (
+ id INT NOT NULL AUTO_INCREMENT,
+ nome VARCHAR (30) NOT NULL ,
+ nascimento DATE,
+ sexo ENUM('M' ,'F'),
+ peso DECIMAL(5,2),
+ altura DECIMAL(3,2)  ,
+ nacionalidade VARCHAR(20) DEFAULT 'BRASIL',
+ PRIMARY KEY (id)
+) DEFAULT CHARSET = utf8 ;
 
  ```
+
+## Criar um registro no banco de dados 
+
+```sql
+ INSERT INTO pessoas 
+ (nome,nascimento,sexo,peso,altura,nacionalidade)
+ VALUES
+ ('Ciclano Fulano ','1993-01-12','M', '75,4','2,83','BRASIL');
+```
