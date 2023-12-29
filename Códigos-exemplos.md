@@ -1,6 +1,10 @@
 ## Criar Banco de dados 
 
-## Criar tabela e criar colunas com definição de tipo  
+```sql
+CREATE DATABASE bd ;
+```
+
+## Criar tabela no bd e criar colunas com definição de tipo  
 
  ```sql
 
@@ -34,7 +38,7 @@
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
 ```
 
-## Criar vários registros para tabela no  banco de dados 
+## Criar vários registros na tabela pessoas para o banco de dados bd
 
 ```sql 
  INSERT INTO pessoas 
@@ -44,7 +48,7 @@
  ('Fulano ','1990-01-12','M', '75.4','2.83','EUA'),
  ('Beltrano','1983-01-12','M', '75.4','2.83','Corea');
 ```
-## Criar uma coluna na tabela , no banco de dados 
+## Criar uma coluna na tabela pessoas , no banco de dados bd
 
 ```sql
  ALTER TABLE pessoas 
