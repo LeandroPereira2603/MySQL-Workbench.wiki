@@ -114,7 +114,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
  ORDER BY nome ;
 -- ou
- ORDER BY nome ;
+ ORDER BY nome asc ;
 
 ```
 
