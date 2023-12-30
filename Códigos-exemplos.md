@@ -149,6 +149,7 @@ ORDER BY ano ;
 
 ```
 <p> filtrar coluna nome e ano mostrando referente ao ano 2016 </P>
+
 ```sql
  SELECT nome , ano FROM pessoas 
  WHERE ano = '2016'
