@@ -124,7 +124,7 @@ LIMITE  5;
  ```sql
  ORDER BY nome ;;
  ```
-<p> vai ordenar a tabela ordem crescente da coluna nome 
+<p> vai ordenar organizar a coluna nome da  tabela  em ordem crescente . 
 
 ## Definir o padrão de caractere utf8
 
