@@ -116,5 +116,13 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```
 
+<p> Organizar em ordem decrescente a coluna nome da tabela pessoas </p>
+
+```sql 
+
+ ORDER BY nome desc ;
+
+```
+
 
 
