@@ -12,3 +12,15 @@ ORDER BY ano ;
 SELECT * FROM cursos
 WHERE ano in (2014 ,2016)
 ORDER BY ano ;
+
+-- Operadores de Lógica 
+
+-- AND --
+
+
+
+
+-- OR -- 
+
+
+
