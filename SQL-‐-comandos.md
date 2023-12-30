@@ -136,6 +136,14 @@ LIMITE  5;
  DEFAULT COLLATE utf8_general_ci;
  ```
 
+## LIKE 
+
+<p> Vai mostrar todos nomes que começam com a letra p  </p>
+   ```MySql
+    SELECT * FROM cadastro
+    WHERE nome = LIKE 'p%';
+   
+   ```
 
   ## Nomenclaturas : siglas de indentificação 
  
@@ -191,4 +199,4 @@ ou
   show table
  ```
 
-  <p> mostra a tabela </p>
+  
