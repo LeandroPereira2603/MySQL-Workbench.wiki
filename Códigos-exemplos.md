@@ -113,6 +113,8 @@ ADD COLUMN profissao varchar (20) FIRST ;
 ```sql 
 
  ORDER BY nome ;
+-- ou
+ ORDER BY nome ;
 
 ```
 
