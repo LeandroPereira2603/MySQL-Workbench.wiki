@@ -164,5 +164,11 @@ ORDER BY ano ;
  ORDER BY nome ;
 ```
 
+<p> filtra todos nomes que começam com a letra p  </p>
+   ```MySql
+    SELECT * FROM cadastro
+    WHERE nome = LIKE 'p%';
+   -- tem sempre que colocar o % depois da letra pra darr certo -- 
+   ```
 
 
