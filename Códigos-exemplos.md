@@ -187,4 +187,13 @@ ORDER BY ano ;
    -- tem sempre que colocar o % antes e depois da letra pra dar certo -- 
    ```
 
+<p> filtra todos nomes que terminam com a letra p e começam com ph  </p>
+
+   ```MySql
+    SELECT * FROM pessoas
+    WHERE nome = LIKE 'ph%p%';
+   -- tem sempre que colocar o % antes e depois da letra pra dar certo --
+   -- vai filtrar exemplos de nome photoshop , php  etc .. --
+   ```
+
 
