@@ -109,7 +109,9 @@ ADD COLUMN profissao varchar (20) FIRST ;
 ## ORDER BY 
 
 <p> Organizar em ordem crescente a coluna nome da tabela pessoas </p>
+
 ```sql 
+
 ORDER BY nome ;
 
 ```
