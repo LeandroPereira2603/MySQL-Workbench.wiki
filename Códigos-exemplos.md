@@ -129,5 +129,31 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```
 
+# SELECT 
+
+### Filtrar colunas 
+
+<p> selecionar apenas 3 colunas da tabelea
+
+```sql
+SELECT ano , nome , carga FROM pessoas
+ORDER BY ano ;
+```
+### Filtrar linhas 
+
+```sql
+
+ SELECT * FROM pessoas 
+ WHERE ano = '2016'
+ ORDER BY nome ;
+
+```
+<p> filtrar coluna nome e ano mostrando referente ao ano 2016 </P>
+```sql
+ SELECT nome , ano FROM pessoas 
+ WHERE ano = '2016'
+ ORDER BY nome ;
+```
+
 
 
