@@ -11,7 +11,7 @@
 
 Server > Data import 
 
-<p> seleciona o arquivo dump para export 
+<p> seleciona o arquivo dump para exportar
 
 
 
