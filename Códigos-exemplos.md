@@ -73,15 +73,6 @@ ALTER TABLE pessoas
 ADD COLUMN profissao varchar (20) FIRST ;
 ```
 
-## inserir uma coluna com auto_increment na primeira coluna
-
-```sql 
-ALTER TABLE cursos
- ADD id INT UNSIGNED NOT NULL AUTO_INCREMENT FIRST,
- ADD INDEX (id);
-```
-
-
 # Deletar 
 
 ## Deletar a coluna profissao na tabela pessoas , no banco de dados bd 
