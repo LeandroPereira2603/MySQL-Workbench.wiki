@@ -11,7 +11,8 @@
 
 Server > Data import 
 
-<p> seleciona o arquivo dump para exportar
+<p> seleciona o arquivo dump para exportar </P>
+<p> vai pedir a senha root geralmente e vazio a não ser que colocou a senha ,se não colocou a senha e so apertar enter .</p>
 
 
 
