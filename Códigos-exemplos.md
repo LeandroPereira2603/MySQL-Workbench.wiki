@@ -156,5 +156,13 @@ ORDER BY ano ;
  ORDER BY nome ;
 ```
 
+<p> filtrar coluna nome e ano mostrando referente ao ano menor 2015 </P>
+
+```sql
+ SELECT nome , ano FROM pessoas 
+ WHERE ano <= '2015'
+ ORDER BY nome ;
+```
+
 
 
