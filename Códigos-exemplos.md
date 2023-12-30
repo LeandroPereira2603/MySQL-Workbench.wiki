@@ -198,4 +198,12 @@ ORDER BY ano ;
    -- vai filtrar exemplos de nome photoshop , php  etc .. --
    ```
 
+<p> filtra todos nomes que tenham na frase leandro no inicio ou final   </p>
+
+   ```MySql
+    SELECT * FROM pessoas
+    WHERE nome = LIKE '%leandro%';
+
+   ```
+
 
