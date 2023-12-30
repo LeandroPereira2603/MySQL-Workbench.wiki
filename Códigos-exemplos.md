@@ -171,14 +171,14 @@ ORDER BY peso ;
 
    ```MySql
     SELECT * FROM pessoas
-    WHERE nome = LIKE 'p%';
+    WHERE nome  LIKE 'p%';
    -- tem sempre que colocar o % depois da letra pra dar certo -- 
    ```
 <p> filtra todos nomes que terminam com a letra p  </p>
 
    ```MySql
     SELECT * FROM pessoas
-    WHERE nome = LIKE '%p';
+    WHERE nome  LIKE '%p';
    -- tem sempre que colocar o % antes da letra pra dar certo -- 
    ```
 
@@ -186,7 +186,7 @@ ORDER BY peso ;
 
    ```MySql
     SELECT * FROM pessoas
-    WHERE nome = LIKE '%p%';
+    WHERE nome  LIKE '%p%';
    -- tem sempre que colocar o % antes e depois da letra pra dar certo -- 
    ```
 
@@ -194,7 +194,7 @@ ORDER BY peso ;
 
    ```MySql
     SELECT * FROM pessoas
-    WHERE nome = LIKE 'ph%p%';
+    WHERE nome  LIKE 'ph%p%';
    -- tem sempre que colocar o % antes e depois da letra pra dar certo --
    -- vai filtrar exemplos de nome photoshop , php  etc .. --
    ```
@@ -203,7 +203,7 @@ ORDER BY peso ;
 
    ```MySql
     SELECT * FROM pessoas
-    WHERE nome = LIKE '%leandro%';
+    WHERE nome  LIKE '%leandro%';
 
    ```
 
