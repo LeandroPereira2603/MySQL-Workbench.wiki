@@ -159,6 +159,10 @@ LIMITE  5;
  ```sql
     describle pessoas
  ```
+ou
+```sql
+    desc pessoas
+ ```
    <p> serve para mostrar as informaçôes do tipo e os nomes da tabela </p>
 
  ```sql
