@@ -1,6 +1,19 @@
 # MySql - Workbench 
 
-<p> dois modos para acessar  o export data </p>
+## Exportar banco de dados 
 
-1 - Tela principal > aba navigator > rodape administration > data export <br>
+<p> Dois modos para acessar o export data </p>
+
+1 - Tela principal > aba (navigator) > rodapé da aba navigator - do lado do schema > administration > Data export <br>
 2 - Server > Data export 
+
+# Import Data 
+
+Server > Data import 
+
+<p> seleciona o arquivo dump para export 
+
+
+
+
+
