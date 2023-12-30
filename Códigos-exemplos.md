@@ -112,7 +112,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```sql 
 
-ORDER BY nome ;
+ ORDER BY nome ;
 
 ```
 
