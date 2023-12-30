@@ -169,7 +169,22 @@ ORDER BY ano ;
    ```MySql
     SELECT * FROM cadastro
     WHERE nome = LIKE 'p%';
-   -- tem sempre que colocar o % depois da letra pra darr certo -- 
+   -- tem sempre que colocar o % depois da letra pra dar certo -- 
+   ```
+<p> filtra todos nomes que terminam com a letra p  </p>
+
+   ```MySql
+    SELECT * FROM cadastro
+    WHERE nome = LIKE '%p';
+   -- tem sempre que colocar o % antes da letra pra dar certo -- 
+   ```
+
+<p> filtra todos nomes que terminam e começam com a letra p  </p>
+
+   ```MySql
+    SELECT * FROM cadastro
+    WHERE nome = LIKE '%p%';
+   -- tem sempre que colocar o % antes e depois da letra pra dar certo -- 
    ```
 
 
