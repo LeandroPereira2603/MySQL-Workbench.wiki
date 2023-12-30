@@ -139,6 +139,7 @@ LIMITE  5;
 ## LIKE 
 
 <p> Vai mostrar todos nomes que começam com a letra p  </p>
+
    ```MySql
     SELECT * FROM cadastro
     WHERE nome = LIKE 'p%';
