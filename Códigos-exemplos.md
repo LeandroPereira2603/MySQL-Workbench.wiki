@@ -112,8 +112,12 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```sql 
 
+ SELECT * FROM pessoas
  ORDER BY nome ;
+
 -- ou
+
+ SELECT * FROM pessoas
  ORDER BY nome asc ;
 
 ```
@@ -122,6 +126,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```sql 
 
+ SELECT * FROM pessoas
  ORDER BY nome desc ;
 
 ```
