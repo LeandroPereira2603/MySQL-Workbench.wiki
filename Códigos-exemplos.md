@@ -114,7 +114,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
  SELECT * FROM pessoas
  ORDER BY nome ;
--- ou --
+      -- ou --
  SELECT * FROM pessoas
  ORDER BY nome asc ;
 
