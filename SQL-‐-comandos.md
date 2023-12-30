@@ -119,6 +119,12 @@ LIMITE  5;
  ```sql
  DROP TABLE cadastro;
  ```
+## ORDER BY 
+
+ ```sql
+ ORDER BY nome ;;
+ ```
+<p> vai ordenar a tabela ordem crescente da coluna nome 
 
 ## Definir o padrão de caractere utf8
 
