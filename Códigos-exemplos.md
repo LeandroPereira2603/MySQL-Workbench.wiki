@@ -19,6 +19,7 @@ CREATE DATABASE bd ;
  peso DECIMAL(5,2),
  altura DECIMAL(3,2)  ,
  nacionalidade VARCHAR(20) DEFAULT 'BRASIL',
+ ano year,
  PRIMARY KEY (id)
 ) DEFAULT CHARSET = utf8 ;
 
@@ -29,9 +30,9 @@ CREATE DATABASE bd ;
 
 ```sql
  INSERT INTO pessoas 
- (nome,nascimento,sexo,peso,altura,nacionalidade)
+ (nome,nascimento,sexo,peso,altura,nacionalidade,ano)
  VALUES
- ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
+ ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL','1993');
 ```
 
 <p> Quando estiver igual a ordem que está no banco de dados ,não precisa defini-la nos campos , exemplo : </p>
@@ -39,18 +40,18 @@ CREATE DATABASE bd ;
 ```sql
  INSERT INTO pessoas 
  VALUES
- ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL');
+ (id,'Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL','1993');
 ```
 
 ## Inserir vários registros na tabela pessoas para o banco de dados bd
 
 ```sql 
  INSERT INTO pessoas 
- (nome,nascimento,sexo,peso,altura,nacionalidade)
+ (nome,nascimento,sexo,peso,altura,nacionalidade,ano)
  VALUES
- ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL'),
- ('Fulano ','1990-01-12','M', '75.4','2.83','EUA'),
- ('Beltrano','1983-01-12','M', '75.4','2.83','Corea');
+ ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL','1996'),
+ ('Fulano ','1990-01-12','M', '75.4','2.83','EUA','1995'),
+ ('Beltrano','1983-01-12','M', '75.4','2.83','Corea',1994);
 ```
 ## Inserir uma coluna profissao na tabela pessoas , no banco de dados bd
 
@@ -136,8 +137,8 @@ ADD COLUMN profissao varchar (20) FIRST ;
 <p> selecionar apenas 3 colunas da tabelea
 
 ```sql
-SELECT ano , nome , carga FROM pessoas
-ORDER BY ano ;
+SELECT peso , nome , altura FROM pessoas
+ORDER BY peso ;
 ```
 ### Filtrar linhas 
 
