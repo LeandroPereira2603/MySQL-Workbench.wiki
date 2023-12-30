@@ -142,9 +142,18 @@ LIMITE  5;
 
    ```MySql
     SELECT * FROM cadastro
-    WHERE nome = LIKE 'p%';
-   
+    WHERE nome = LIKE 'p%';   
    ```
+
+## DISTINCT
+
+<p> para tirar a replica de numeros e caracteres da lista </p>
+
+  ```MySql
+    SELECT DISTINCT Nacionalidade FROM cadastro ;
+   ```
+
+   
 
   ## Nomenclaturas : siglas de indentificação 
  
