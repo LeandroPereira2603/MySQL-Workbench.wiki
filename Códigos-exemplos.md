@@ -164,6 +164,8 @@ ORDER BY ano ;
  ORDER BY nome ;
 ```
 
+### Filtrar caracteres
+
 <p> filtra todos nomes que começam com a letra p  </p>
 
    ```MySql
