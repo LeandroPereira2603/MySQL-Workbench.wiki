@@ -229,6 +229,11 @@ ORDER BY peso ;
 SELECT COUNT(*) FROM pessoas ;
 
 ```
-   
+<p> Mostra a quantidade total do ano cadastrado ,  que é maior que o ano 1990 .
 
+```sql
+
+ SELECT COUNT(*) FROM pessoas WHERE ano > 1990 ;
+   
+```
 
