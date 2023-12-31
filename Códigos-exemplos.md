@@ -238,7 +238,7 @@ SELECT COUNT(*) FROM pessoas ;
 ```
 ### Máximo 
 
-<p> Verificar qual é o ano máximo cadasrado da tabela pessoas  .
+<p> Verificar qual é o ano máximo cadasrado da tabela pessoas  </p>
 
 ```sql
 
