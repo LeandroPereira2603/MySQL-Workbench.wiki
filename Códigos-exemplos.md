@@ -216,9 +216,9 @@ ORDER BY peso ;
     SELECT DISTINCT Nacionalidade FROM pessoas ;
    ```
 
-##Count
+# Count
 
-### Estástisca : Contar
+## Estástisca : Contar
 
 <p> Mostra a quantidade total cadastrado em tabela pessoas </P>
 
