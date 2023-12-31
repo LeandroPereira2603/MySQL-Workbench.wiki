@@ -216,7 +216,7 @@ ORDER BY peso ;
     SELECT DISTINCT Nacionalidade FROM pessoas ;
    ```
 
-## Calculo Contar
+## Calculo 
 
 ### totais
 
@@ -265,5 +265,12 @@ SELECT MIN(peso) FROM pessoas WHERE ano = '1993' ;
 ```sql 
 
 SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
+<p> Somar todos os pesos da tabela pessoas
+
+```sql 
+
+SELECT SUM(peso) FROM pessoas ;
 
 ```
