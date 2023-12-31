@@ -274,3 +274,11 @@ SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
 SELECT SUM(peso) FROM pessoas ;
 
 ```
+
+<p> mEDIA DE todos os pesos da tabela pessoas
+
+```sql 
+
+SELECT AVG(peso) FROM pessoas ;
+
+```
