@@ -1,5 +1,15 @@
-# Criar 
+# vERIFICAR 
 
+## Verificar se o banco de dados est selecionado , senão nenhum código irá funcionar 
+
+```sql
+
+use bd ;
+
+```
+
+
+# criar
 
 ## Criar  um Banco de dados exemplo : bd
 
