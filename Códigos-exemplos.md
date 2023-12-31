@@ -4,7 +4,7 @@
 
 ```sql
 
-use bd ;
+USE bd ;
 
 ```
 
