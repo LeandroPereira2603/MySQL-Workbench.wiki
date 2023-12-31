@@ -9,7 +9,7 @@ CREATE DATABASE bd ;
 
 ## Verificar
 
-### Verificar se o banco de dados est selecionado , senão nenhum código irá funcionar 
+<p> Verificar se o banco de dados est selecionado , senão nenhum código irá funcionar  </p>
 
 ```sql
 
