@@ -220,6 +220,8 @@ ORDER BY peso ;
 
 ## Estástisca : Contar
 
+### totais
+
 <p> Mostra a quantidade total cadastrado em tabela pessoas </P>
 
 ```sql
