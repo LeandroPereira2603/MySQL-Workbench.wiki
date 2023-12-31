@@ -152,7 +152,13 @@ LIMITE  5;
   ```MySql
     SELECT DISTINCT Nacionalidade FROM cadastro ;
    ```
+## Count 
 
+<p> serve para contar os itens  </p>
+
+  ```MySql
+    SELECT COUNT(*) FROM cadastro ;
+   ```
    
 
   ## Nomenclaturas : siglas de indentificação 
