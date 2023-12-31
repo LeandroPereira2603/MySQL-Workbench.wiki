@@ -245,3 +245,11 @@ SELECT COUNT(*) FROM pessoas ;
 SELECT MAX(ano) FROM pessoas ;
 
 ```
+
+<p> Verificar qual é o número maximo de peso cadastro , referente as pessoas do ano 1993 .
+
+```sql 
+
+SELECT MAX(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
