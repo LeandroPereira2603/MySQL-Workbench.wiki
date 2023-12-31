@@ -251,3 +251,19 @@ SELECT MAX(ano) FROM pessoas ;
 SELECT MAX(peso) FROM pessoas WHERE ano = '1993' ;
 
 ```
+
+<p> Verificar qual é o número minimo de peso cadastro , referente as pessoas do ano 1993 .
+
+```sql 
+
+SELECT MIN(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
+
+<p> Verificar qual é o número minimo e o nome de peso cadastro , referente as pessoas do ano 1993 .
+
+```sql 
+
+SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
