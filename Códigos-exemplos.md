@@ -1,13 +1,3 @@
-# Verificar
-
-## Verificar se o banco de dados est selecionado , senão nenhum código irá funcionar 
-
-```sql
-
-USE bd ;
-
-```
-
 
 # criar
 
@@ -16,6 +6,17 @@ USE bd ;
 ```sql
 CREATE DATABASE bd ;
 ```
+
+## Verificar
+
+### Verificar se o banco de dados est selecionado , senão nenhum código irá funcionar 
+
+```sql
+
+USE bd ;
+
+```
+
 
 ## Criar tabela e criar colunas com definição de tipo no bd   
 
