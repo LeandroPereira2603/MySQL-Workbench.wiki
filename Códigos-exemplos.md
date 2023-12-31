@@ -216,9 +216,7 @@ ORDER BY peso ;
     SELECT DISTINCT Nacionalidade FROM pessoas ;
    ```
 
-# Calculo 
-
-## Contar
+## Calculo Contar
 
 ### totais
 
