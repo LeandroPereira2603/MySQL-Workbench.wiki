@@ -159,7 +159,63 @@ LIMITE  5;
   ```MySql
     SELECT COUNT(*) FROM cadastro ;
    ```
-   
+
+
+## Máximo 
+
+<p> Verificar qual é o ano máximo cadasrado da tabela pessoas  </p>
+
+```sql
+
+SELECT MAX(ano) FROM pessoas ;
+
+```
+
+<p> Verificar qual é o número maximo de peso cadastro , referente as pessoas do ano 1993 .
+
+```sql 
+
+SELECT MAX(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
+
+## Min
+
+
+<p> Verificar qual é o número minimo de peso cadastro , referente as pessoas do ano 1993 .
+
+```sql 
+
+SELECT MIN(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
+
+<p> Verificar qual é o número minimo e o nome de peso cadastro , referente as pessoas do ano 1993 .
+
+```sql 
+
+SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
+
+```
+<p> Somar todos os pesos da tabela pessoas
+
+```sql 
+
+SELECT SUM(peso) FROM pessoas ;
+
+```
+## AVG
+
+<p> mEDIA DE todos os pesos da tabela pessoas
+
+```sql 
+
+SELECT AVG(peso) FROM pessoas ;
+
+```
+
+
+
 
   ## Nomenclaturas : siglas de indentificação 
  
