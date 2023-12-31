@@ -1,4 +1,4 @@
-# vERIFICAR 
+# Verificar
 
 ## Verificar se o banco de dados est selecionado , senão nenhum código irá funcionar 
 
