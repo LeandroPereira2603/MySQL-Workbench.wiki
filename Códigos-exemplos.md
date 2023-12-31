@@ -216,9 +216,9 @@ ORDER BY peso ;
     SELECT DISTINCT Nacionalidade FROM pessoas ;
    ```
 
-# Count
+# Calculo 
 
-## Estástisca : Contar
+## Contar
 
 ### totais
 
@@ -236,4 +236,12 @@ SELECT COUNT(*) FROM pessoas ;
  SELECT COUNT(*) FROM pessoas WHERE ano > 1990 ;
    
 ```
+### Máximo 
 
+<p> Verificar qual é o ano máximo cadasrado da tabela pessoas  .
+
+```sql
+
+SELECT MAX(ano) FROM pessoas ;
+
+```
