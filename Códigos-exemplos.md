@@ -147,6 +147,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
 SELECT peso FROM pessoas
 GROUP BY peso
 ORDER BY peso;
+
 ```
 
 # SELECT 
