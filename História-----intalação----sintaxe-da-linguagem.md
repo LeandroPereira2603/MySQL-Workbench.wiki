@@ -17,17 +17,18 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 
 ## Sintaxe da Linguagem 
 
-<p> pode deixar os comandos em uppoercase maiusculo  </p>
+<p> pode deixar os comandos em uppercase "maiusculo"  </p>
 
 ```sql
  create database cadastro;
 ```
 
-<p> e também pode deixar em  maiusculo </p>
+<p> e também pode deixar em  minusculo  </p>
 
 ```sql
  CREATE DATABASE cadastro;
 ```
+<p> LLP : Particulamente prefiro usar a sintaxe uppercase , fica mais claro e robusto visualmente , mas fica o critério do programador </p>
 
 <P> pode definir os nomes com crase ou sem crase , o recomendado é sem crase 
 
