@@ -30,9 +30,8 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 ```
 <p> LLP : Particulamente prefiro usar a sintaxe uppercase , fica mais claro e robusto visualmente , mas fica o critério do programador OU da empresa . </p>
 
-<P> pode definir os nomes com crase ou sem crase , o recomendado é sem crase 
 
-<p> exemplo com crase </p>
+<p> pode definir os nomes com crase ou sem crase , o recomendado é sem crase . </p>
 
 ```SQL 
  CREATE TABLE exemplo (
