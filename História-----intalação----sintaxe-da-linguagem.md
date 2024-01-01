@@ -1,6 +1,12 @@
 # MySql - História  
 
-<p> Surgiu em 1970 graças a empresa cobasil que foi responsável de criar a lingagem de programação cobol que era com próposito destinado para defesena nacional dos estados unidos , foi uma que impulsionou a criação  do banco de dados por conta da lógica de programação . </P>  
+<p> Surgiu em 1970 graças a empresa cobasil que foi responsável de criar a lingagem de programação cobol que era com próposito destinado para defesena nacional dos estados unidos , foi uma que impulsionou a criação  do banco de dados por conta da lógica de programação , lançada em 
+23 de maio de 1995 desenvolvedor Oracle Corporation </p> 
+
+
+<!--EndFragment-->
+</body>
+</html>[23 de maio](https://pt.wikipedia.org/wiki/23_de_maio) de [1995](https://pt.wikipedia.org/wiki/1995) (28 anos) . </P>  
 
 ## Intalando os softwares 
 
