@@ -302,6 +302,8 @@ SELECT MAX(peso) FROM pessoas WHERE ano = '1993' ;
 
 ```sql 
 
+### Min
+
 SELECT MIN(peso) FROM pessoas WHERE ano = '1993' ;
 
 ```
@@ -317,9 +319,13 @@ SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
 
 ```sql 
 
+### SUM
+
 SELECT SUM(peso) FROM pessoas ;
 
 ```
+
+### Media
 
 <p> MEDIA DE todos os pesos da tabela pessoas
 
