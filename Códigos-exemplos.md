@@ -271,6 +271,14 @@ SELECT DISTINCT peso , COUNT(*) FROM pessoas
 ORDER BY totaulas;
 ```
 
+<p> alem de agrupar peso e organizar , contar todos os registros </p> 
+
+```sql
+SELECT peso, count(*) FROM pessoas
+GROUP BY peso
+ORDER BY peso;
+```
+
 
 ### Máximo 
 
