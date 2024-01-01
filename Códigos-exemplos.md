@@ -159,7 +159,7 @@ SELECT ano, COUNT(*) FROM pessoas
 GROUP BY ano 
 ORDER BY count(*) ;
 ```
-<p> ira selecionar toda a tabela pessoas contando a coluna ano,  mostrando todos os anos que tem a contagem maior E igual a 5  , organizado por ordem crescente </p>
+<p> Ira selecionar toda a tabela pessoas contando a coluna ano,  mostrando todos os anos que tem a contagem maior E igual a 5  , organizado por ordem crescente </p>
 
 ```sql
 SELECT ano, COUNT(*) FROM pessoas
@@ -172,7 +172,7 @@ ORDER BY count(*) ;
 
 ### Filtrar colunas 
 
-<p> selecionar apenas 3 colunas da tabelea
+<p> Irá selecionar apenas 3 colunas da tabelea
 
 ```sql
 SELECT peso , nome , altura FROM pessoas
@@ -187,7 +187,7 @@ ORDER BY peso ;
  ORDER BY nome ;
 
 ```
-<p> filtrar coluna nome e ano mostrando referente ao ano 2016 </P>
+<p> Filtrar coluna nome e ano mostrando referente ao ano 2016 </P>
 
 ```sql
  SELECT nome , ano FROM pessoas 
@@ -195,7 +195,7 @@ ORDER BY peso ;
  ORDER BY nome ;
 ```
 
-<p> filtrar coluna nome e ano mostrando referente ao ano menor 2015 </P>
+<p> Filtrar coluna nome e ano mostrando referente ao ano menor 2015 </P>
 
 ```sql
  SELECT nome , ano FROM pessoas 
@@ -205,14 +205,14 @@ ORDER BY peso ;
 
 ### Filtrar caracteres
 
-<p> filtra todos nomes que começam com a letra p  </p>
+<p> Filtra todos nomes que começam com a letra p  </p>
 
    ```MySql
     SELECT * FROM pessoas
     WHERE nome  LIKE 'p%';
    -- tem sempre que colocar o % depois da letra pra dar certo -- 
    ```
-<p> filtra todos nomes que terminam com a letra p  </p>
+<p> Filtra todos nomes que terminam com a letra p  </p>
 
    ```MySql
     SELECT * FROM pessoas
@@ -220,7 +220,7 @@ ORDER BY peso ;
    -- tem sempre que colocar o % antes da letra pra dar certo -- 
    ```
 
-<p> filtra todos nomes que terminam e começam com a letra p  </p>
+<p> Filtra todos nomes que terminam e começam com a letra p  </p>
 
    ```MySql
     SELECT * FROM pessoas
@@ -228,7 +228,7 @@ ORDER BY peso ;
    -- tem sempre que colocar o % antes e depois da letra pra dar certo -- 
    ```
 
-<p> filtra todos nomes que terminam com a letra p e começam com ph  </p>
+<p> Filtra todos nomes que terminam com a letra p e começam com ph  </p>
 
    ```MySql
     SELECT * FROM pessoas
@@ -237,7 +237,7 @@ ORDER BY peso ;
    -- vai filtrar exemplos de nome photoshop , php  etc .. --
    ```
 
-<p> filtra todos nomes que tenham na frase leandro no inicio ou final.   </p>
+<p> Filtra todos nomes que tenham na frase leandro no inicio ou final.   </p>
 
    ```MySql
     SELECT * FROM pessoas
@@ -289,7 +289,7 @@ SELECT DISTINCT peso , COUNT(*) FROM pessoas
 ORDER BY totaulas;
 ```
 
-<p> alem de agrupar peso e organizar , contar todos os registros </p> 
+<p> Além de agrupar peso e organizar , contar todos os registros </p> 
 
 ```sql
 SELECT peso, count(*) FROM pessoas
@@ -345,7 +345,7 @@ SELECT SUM(peso) FROM pessoas ;
 
 ### Media
 
-<p> MEDIA DE todos os pesos da tabela pessoas
+<p> Media de todos os pesos da tabela pessoas
 
 ```sql 
 
