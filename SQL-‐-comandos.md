@@ -206,7 +206,7 @@ SELECT SUM(peso) FROM pessoas ;
 ```
 ## AVG
 
-<p> mEDIA DE todos os pesos da tabela pessoas
+<p> Media de todos os pesos da tabela pessoas
 
 ```sql 
 
@@ -215,7 +215,7 @@ SELECT AVG(peso) FROM pessoas ;
 ```
 ## HAVING
 
-<p> e o mesmo que o comando WHERE , só queespecifico para o comando GROUP BY e ORDER BY </p>
+<p> E o mesmo que o comando WHERE , só que especifico para o comando GROUP BY e ORDER BY </p>
 
 ```sql
 SELECT ano, COUNT(*) FROM cursos
