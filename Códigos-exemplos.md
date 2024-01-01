@@ -141,6 +141,14 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```
 
+<p> Alem de agrupar , organizar em ordem crescente  </p>
+
+````sql 
+SELECT peso FROM pessoas
+GROUP BY peso
+ORDER BY peso;
+```
+
 # SELECT 
 
 ### Filtrar colunas 
@@ -238,13 +246,31 @@ ORDER BY peso ;
 SELECT COUNT(*) FROM pessoas ;
 
 ```
-<p> Mostra a quantidade total do ano cadastrado ,  que é maior que o ano 1990 .
+<p> Mostra a quantidade total do ano cadastrado ,  que é maior que o ano 1990 .</p>
 
 ```sql
 
  SELECT COUNT(*) FROM pessoas WHERE ano > 1990 ;
    
 ```
+<p>  Conta todos os registro da  coluna nome da tabela cursos mostrando os registro peso , organnizado por ordem cresccente ;</p>
+
+```sql
+
+SELECT peso , COUNT(nome) FROM pessoas 
+GROUP BY carga ; 
+
+```
+
+
+<p> Contar todos sos registros  distintas de peso da tabela pessoas , organizado em ordem crescente </p>
+
+```sql
+SELECT DISTINCT peso , COUNT(*) FROM pessoas
+ORDER BY totaulas;
+```
+
+
 ### Máximo 
 
 <p> Verificar qual é o ano máximo cadasrado da tabela pessoas  </p>
@@ -286,7 +312,7 @@ SELECT SUM(peso) FROM pessoas ;
 
 ```
 
-<p> mEDIA DE todos os pesos da tabela pessoas
+<p> MEDIA DE todos os pesos da tabela pessoas
 
 ```sql 
 
