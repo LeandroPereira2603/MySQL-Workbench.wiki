@@ -298,7 +298,7 @@ ORDER BY peso;
 ```
 
 
-### Máximo 
+### Max (Máximo)
 
 <p> Verificar qual é o ano máximo cadasrado da tabela pessoas  </p>
 
@@ -319,7 +319,7 @@ SELECT MAX(peso) FROM pessoas WHERE ano = '1993' ;
 <p> Verificar qual é o número minimo de peso cadastro , referente as pessoas do ano 1993 .
 
 
-### Min
+### Min (Minimo)
 
 ```sql 
 SELECT MIN(peso) FROM pessoas WHERE ano = '1993' ;
@@ -336,14 +336,14 @@ SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
 <p> Somar todos os pesos da tabela pessoas
 
 
-### SUM
+### SUM (Soma)
 
 ```sql 
 SELECT SUM(peso) FROM pessoas ;
 
 ```
 
-### Media
+### AVG (Media)
 
 <p> Media de todos os pesos da tabela pessoas
 
