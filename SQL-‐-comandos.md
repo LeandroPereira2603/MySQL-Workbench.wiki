@@ -213,7 +213,7 @@ SELECT SUM(peso) FROM pessoas ;
 SELECT AVG(peso) FROM pessoas ;
 
 ```
-### HAVING
+## HAVING
 
 <p> e o mesmo que o comando WHERE , só queespecifico para o comando GROUP BY e ORDER BY </p>
 
