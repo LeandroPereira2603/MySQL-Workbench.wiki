@@ -141,7 +141,7 @@ ADD COLUMN profissao varchar (20) FIRST ;
  ORDER BY nome desc ;
 
 ```
-### GROUP BY
+## GROUP BY
 
 <p> Além de agrupar , organizar em ordem crescente  </p>
 
