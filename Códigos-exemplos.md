@@ -151,6 +151,14 @@ ORDER BY peso;
 
 ```
 
+<p> Ira organizar e agrupar pela coluna ano , contanoo o total de pessoas no mesmo ano  </p>
+
+```sql 
+SELECT ano, COUNT(*) FROM pessoas
+GROUP BY ano 
+ORDER BY count(*) ;
+```
+
 # SELECT 
 
 ### Filtrar colunas 
