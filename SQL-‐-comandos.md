@@ -213,7 +213,16 @@ SELECT SUM(peso) FROM pessoas ;
 SELECT AVG(peso) FROM pessoas ;
 
 ```
+### HAVING
 
+<p> e o mesmo que o comando WHERE , só queespecifico para o comando GROUP BY e ORDER BY </p>
+
+```sql
+SELECT ano, COUNT(*) FROM cursos
+GROUP BY ano 
+HAVING count(ano) >= 5
+ORDER BY count(*) ;
+```
 
 
 
