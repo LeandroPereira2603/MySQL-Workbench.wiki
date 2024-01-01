@@ -238,7 +238,7 @@ ORDER BY peso ;
 
 ## Calculo 
 
-### totais
+### Total
 
 <p> Mostra a quantidade total cadastrado em tabela pessoas </P>
 
