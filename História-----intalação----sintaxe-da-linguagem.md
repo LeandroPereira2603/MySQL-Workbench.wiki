@@ -33,13 +33,13 @@ Os comandos , para criar e alterar os dados , pode ser também feito no terminal
 <p> pode deixar os comandos em uppercase "maiusculo"  </p>
 
 ```sql
- create database cadastro;
+CREATE DATABASE cadastro;
 ```
 
 <p> e também pode deixar em  minusculo  </p>
 
 ```sql
- CREATE DATABASE cadastro;
+  create database cadastro;
 ```
 <p> LLP : Particulamente prefiro usar a sintaxe uppercase , fica mais claro e robusto visualmente , mas fica o critério do programador OU da empresa . </p>
 
