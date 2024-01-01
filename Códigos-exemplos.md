@@ -63,7 +63,7 @@ USE bd ;
  VALUES
  ('Ciclano Fulano ','1993-01-12','M', '75.4','2.83','BRASIL','1996'),
  ('Fulano ','1990-01-12','M', '75.4','2.83','EUA','1995'),
- ('Beltrano','1983-01-12','M', '75.4','2.83','Corea',1994);
+ ('Beltrano','1983-01-12','M', '75.4','2.83','COREA',1994);
 ```
 ## Inserir uma coluna profissao na tabela pessoas , no banco de dados bd
 
