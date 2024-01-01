@@ -141,9 +141,9 @@ ADD COLUMN profissao varchar (20) FIRST ;
 
 ```
 
-<p> Alem de agrupar , organizar em ordem crescente  </p>
+<p> Além de agrupar , organizar em ordem crescente  </p>
 
-````sql 
+```sql 
 SELECT peso FROM pessoas
 GROUP BY peso
 ORDER BY peso;
