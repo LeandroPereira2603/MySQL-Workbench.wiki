@@ -39,7 +39,7 @@ CREATE DATABASE cadastro;
 <p> e também pode deixar em  minusculo  </p>
 
 ```sql
-  create database cadastro;
+create database cadastro;
 ```
 <p> LLP : Particulamente prefiro usar a sintaxe uppercase , fica mais claro e robusto visualmente , mas fica o critério do programador OU da empresa . </p>
 
