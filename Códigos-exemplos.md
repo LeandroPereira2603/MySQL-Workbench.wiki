@@ -158,6 +158,14 @@ SELECT ano, COUNT(*) FROM pessoas
 GROUP BY ano 
 ORDER BY count(*) ;
 ```
+<p> ira selecionar toda a tabela pessoas contando a coluna ano,  mostrando todos os anos que tem a contagem maior E igual a 5  , organizado por ordem crescente </p>
+
+```sql
+SELECT ano, COUNT(*) FROM pessoas
+GROUP BY ano 
+HAVING count(ano) >= 5
+ORDER BY count(*) ;
+```
 
 # SELECT 
 
