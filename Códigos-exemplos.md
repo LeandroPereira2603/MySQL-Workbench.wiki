@@ -318,10 +318,10 @@ SELECT MAX(peso) FROM pessoas WHERE ano = '1993' ;
 
 <p> Verificar qual é o número minimo de peso cadastro , referente as pessoas do ano 1993 .
 
-```sql 
 
 ### Min
 
+```sql 
 SELECT MIN(peso) FROM pessoas WHERE ano = '1993' ;
 
 ```
@@ -335,10 +335,10 @@ SELECT nome , MIN(peso) FROM pessoas WHERE ano = '1993' ;
 ```
 <p> Somar todos os pesos da tabela pessoas
 
-```sql 
 
 ### SUM
 
+```sql 
 SELECT SUM(peso) FROM pessoas ;
 
 ```
