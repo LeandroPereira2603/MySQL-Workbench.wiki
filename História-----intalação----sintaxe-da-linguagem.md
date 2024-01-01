@@ -28,7 +28,7 @@ Site oficial : [https://www.apachefriends.org/pt_br/download.html](https://www.a
 ```sql
  CREATE DATABASE cadastro;
 ```
-<p> LLP : Particulamente prefiro usar a sintaxe uppercase , fica mais claro e robusto visualmente , mas fica o critério do programador </p>
+<p> LLP : Particulamente prefiro usar a sintaxe uppercase , fica mais claro e robusto visualmente , mas fica o critério do programador OU da empresa . </p>
 
 <P> pode definir os nomes com crase ou sem crase , o recomendado é sem crase 
 
