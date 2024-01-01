@@ -1,3 +1,4 @@
+<p> Mostrando exemplos de todos os comandos SQL , no banco de dados "bd" com a tabela pessoa </p>
 
 # Criar
 
